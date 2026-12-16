@@ -26,5 +26,5 @@ Front Cover: Clear
 Used AI for LDO Pinout
 
 # How To Install?
-Go to install.wled.me or use arduino ide to flash the .BIN file to the ESP32
+Go to https://install.wled.me/ or use arduino ide to flash the .BIN file to the ESP32
 Follow the instructions from the website
