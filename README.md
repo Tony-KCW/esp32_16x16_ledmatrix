@@ -7,6 +7,6 @@ of this model of led is that it can be daisy chained together freeing up gpio sp
 firmware,its a piece of cake to flash!just solder wires or use pogo pins and connect it to a ttl programmer to flash your desiared firmware!
 
 # Schematic
-
+![Project Preview](main/esp32 16x16 led matrix_page-0001.jpg)
 
 
