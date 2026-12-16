@@ -9,7 +9,19 @@ firmware,its a piece of cake to flash!just solder wires or use pogo pins and con
 # Schematic
 ![Project Preview](esp32%2016x16%20led%20matrix_page-0001.jpg)
 
-#
+# Product Photos
+![Front View](front.png)
 
+![Back View](back.png)
 
+# Print Settings
+PETG (Rated Temperature of your spool)
+use 70%infill for frame 
+10%infill for front cover
+Colour:
+Frame: whatever you like
+Front Cover: Clear
+
+# AI Useage
+Used AI for LDO Pinout
 
