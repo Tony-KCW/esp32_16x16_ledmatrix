@@ -25,3 +25,6 @@ Front Cover: Clear
 # AI Useage
 Used AI for LDO Pinout
 
+# How To Install?
+Go to https://pixelit-project.github.io/firmware.html or press from Firmware/link
+Follow the instructions from the website
