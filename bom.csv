@@ -1,0 +1,9 @@
+Item,Qty,Unit cost,Description,Link
+WS2812B,256,$0.10,LED,https://jlcpcb.com/partdetail/Worldsemi-WS2812B_2427V6/C52941389
+ESP32 S3 Wroom 2 N32R16V,1,$13.85,Microcontroller,https://www.digikey.com/en/products/detail/espressif-systems/ESP32-S3-WROOM-2-N32R16V/25811280
+SRA2020,1,$0.61,DIODE SCHOTTKY,https://www.digikey.com/en/products/detail/taiwan-semiconductor-corporation/SRA2020/22542303?s=N4IgTCBcDaIM4CcCGYAMaQF0C%2BQ
+Eg1224,1,$1.00,Switch,https://www.digikey.com/en/products/detail/e-switch/EG1224/502052?s=N4IgTCBcDaIKYHMCMYwBYQF0C%2BQ
+54-00166,1,$0.65,DC Barrel Jack,https://www.digikey.com/en/products/detail/tensility/54-00166/10459294?s=N4IgTCBcDaIEYEMBOSCmAbEBdAvkA
+74HCT1G125,1,$0.10,Level Shifter,https://www.digikey.com/en/products/detail/nexperia-usa-inc/74HCT1G125GW-125/1230716?s=N4IgTCBcDaIOwBYAWBjALgRgOYbAVhAF0BfIA
+1301.9314,2,$0.64,6mm tactile button,https://www.digikey.com/en/products/detail/schurter-inc/1301-9314/2643951
+AP2112k 3.3 TRG1,1,$0.29,LDO,https://www.digikey.com/en/products/detail/diodes-incorporated/AP2112K-3-3TRG1/4470746?s=N4IgTCBcDaIIYAcwEZlgNYAIDMA6bIAugL5A
